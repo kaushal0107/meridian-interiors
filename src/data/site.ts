@@ -4,7 +4,7 @@ export const site = {
   tagline: "Interior design, fit-out and civil contracting in Pune",
   description:
     "Turnkey interior design and civil contracting in Pune. Residential interiors, commercial fit-outs and construction handled end to end — design, materials, labour and supervision.",
-  url: "https://meridian-interiors.example",
+  url: "https://meridian-interiors.vercel.app",
   founded: 2009,
   phones: [
     { display: "+91 98765 43210", href: "tel:+919876543210" },

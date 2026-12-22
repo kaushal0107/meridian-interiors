@@ -5,7 +5,7 @@ a version I wrote as an undergraduate in 2019.
 
 **Stack:** Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · Zod · sharp
 
-Engineering write-up with the measured before-and-after: [`/case-study`](src/app/case-study/page.tsx).
+**Live:** [meridian-interiors.vercel.app](https://meridian-interiors.vercel.app) · Engineering write-up with the measured before-and-after: [`/case-study`](src/app/case-study/page.tsx).
 The original 2019 site belonged to a real client, so it is kept in a private archive rather than in this repository's history.
 
 ---
